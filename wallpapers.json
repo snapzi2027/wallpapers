@@ -66,6 +66,14 @@
    "image": "images/plain-tiger.webp",
    "thumb": "images/thumbs/plain-tiger-thumb.webp",
    "size_kb": 447
+  },
+  {
+   "id": "green-marsh-hawk",
+   "title": "Green Marsh Hawk",
+   "category": "Nature",
+   "image": "images/green-marsh-hawk.webp",
+   "thumb": "images/thumbs/green-marsh-hawk-thumb.webp",
+   "size_kb": 394
   }
  ]
 }
