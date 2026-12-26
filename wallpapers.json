@@ -9,7 +9,9 @@
    "category": "Gradient",
    "image": "images/aurora-dusk.webp",
    "thumb": "images/thumbs/aurora-dusk-thumb.webp",
-   "size_kb": 11
+   "size_kb": 11,
+   "likes": 0,
+   "downloads": 0
   },
   {
    "id": "monsoon-teal",
@@ -17,7 +19,9 @@
    "category": "Gradient",
    "image": "images/monsoon-teal.webp",
    "thumb": "images/thumbs/monsoon-teal-thumb.webp",
-   "size_kb": 10
+   "size_kb": 10,
+   "likes": 0,
+   "downloads": 0
   },
   {
    "id": "sunset-marigold",
@@ -25,7 +29,9 @@
    "category": "Gradient",
    "image": "images/sunset-marigold.webp",
    "thumb": "images/thumbs/sunset-marigold-thumb.webp",
-   "size_kb": 11
+   "size_kb": 11,
+   "likes": 0,
+   "downloads": 0
   },
   {
    "id": "night-slate",
@@ -33,7 +39,9 @@
    "category": "Dark",
    "image": "images/night-slate.webp",
    "thumb": "images/thumbs/night-slate-thumb.webp",
-   "size_kb": 8
+   "size_kb": 8,
+   "likes": 0,
+   "downloads": 0
   },
   {
    "id": "sakura-mist",
@@ -41,7 +49,9 @@
    "category": "Pastel",
    "image": "images/sakura-mist.webp",
    "thumb": "images/thumbs/sakura-mist-thumb.webp",
-   "size_kb": 11
+   "size_kb": 11,
+   "likes": 0,
+   "downloads": 0
   },
   {
    "id": "deep-forest",
@@ -49,7 +59,9 @@
    "category": "Nature",
    "image": "images/deep-forest.webp",
    "thumb": "images/thumbs/deep-forest-thumb.webp",
-   "size_kb": 8
+   "size_kb": 8,
+   "likes": 0,
+   "downloads": 0
   },
   {
    "id": "bmw-m4-meadow",
@@ -57,7 +69,9 @@
    "category": "Cars",
    "image": "images/bmw-m4-meadow.webp",
    "thumb": "images/thumbs/bmw-m4-meadow-thumb.webp",
-   "size_kb": 281
+   "size_kb": 281,
+   "likes": 0,
+   "downloads": 0
   },
   {
    "id": "plain-tiger",
@@ -65,7 +79,9 @@
    "category": "Nature",
    "image": "images/plain-tiger.webp",
    "thumb": "images/thumbs/plain-tiger-thumb.webp",
-   "size_kb": 447
+   "size_kb": 447,
+   "likes": 0,
+   "downloads": 0
   },
   {
    "id": "green-marsh-hawk",
@@ -73,7 +89,9 @@
    "category": "Nature",
    "image": "images/green-marsh-hawk.webp",
    "thumb": "images/thumbs/green-marsh-hawk-thumb.webp",
-   "size_kb": 394
+   "size_kb": 394,
+   "likes": 0,
+   "downloads": 0
   }
  ]
 }
