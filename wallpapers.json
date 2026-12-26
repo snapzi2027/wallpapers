@@ -102,6 +102,16 @@
    "size_kb": 368,
    "likes": 0,
    "downloads": 0
+  },
+  {
+   "id": "highway-horizon",
+   "title": "Highway Horizon",
+   "category": "Nature",
+   "image": "images/highway-horizon.webp",
+   "thumb": "images/thumbs/highway-horizon-thumb.webp",
+   "size_kb": 157,
+   "likes": 0,
+   "downloads": 0
   }
  ]
 }
