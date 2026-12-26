@@ -50,6 +50,14 @@
       "image": "images/deep-forest.webp",
       "thumb": "images/thumbs/deep-forest-thumb.webp",
       "size_kb": 8
+    },
+    {
+      "id": "bmw-m4-meadow",
+      "title": "Meadow M4",
+      "category": "Cars",
+      "image": "images/bmw-m4-meadow.webp",
+      "thumb": "images/thumbs/bmw-m4-meadow-thumb.webp",
+      "size_kb": 281
     }
   ]
 }
