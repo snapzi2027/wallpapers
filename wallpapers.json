@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "updated": "2026-12-26",
+  "base_url": "https://raw.githubusercontent.com/snapzi2027/wallpapers/main/",
+  "wallpapers": [
+    {
+      "id": "aurora-dusk",
+      "title": "Aurora Dusk",
+      "category": "Gradient",
+      "image": "images/aurora-dusk.webp",
+      "thumb": "images/thumbs/aurora-dusk-thumb.webp",
+      "size_kb": 11
+    },
+    {
+      "id": "monsoon-teal",
+      "title": "Monsoon Teal",
+      "category": "Gradient",
+      "image": "images/monsoon-teal.webp",
+      "thumb": "images/thumbs/monsoon-teal-thumb.webp",
+      "size_kb": 10
+    },
+    {
+      "id": "sunset-marigold",
+      "title": "Sunset Marigold",
+      "category": "Gradient",
+      "image": "images/sunset-marigold.webp",
+      "thumb": "images/thumbs/sunset-marigold-thumb.webp",
+      "size_kb": 11
+    },
+    {
+      "id": "night-slate",
+      "title": "Night Slate",
+      "category": "Dark",
+      "image": "images/night-slate.webp",
+      "thumb": "images/thumbs/night-slate-thumb.webp",
+      "size_kb": 8
+    },
+    {
+      "id": "sakura-mist",
+      "title": "Sakura Mist",
+      "category": "Pastel",
+      "image": "images/sakura-mist.webp",
+      "thumb": "images/thumbs/sakura-mist-thumb.webp",
+      "size_kb": 11
+    },
+    {
+      "id": "deep-forest",
+      "title": "Deep Forest",
+      "category": "Nature",
+      "image": "images/deep-forest.webp",
+      "thumb": "images/thumbs/deep-forest-thumb.webp",
+      "size_kb": 8
+    }
+  ]
+}
