@@ -112,6 +112,56 @@
    "size_kb": 157,
    "likes": 0,
    "downloads": 0
+  },
+  {
+   "id": "ember-silk",
+   "title": "Ember Silk",
+   "category": "Dark",
+   "image": "images/ember-silk.webp",
+   "thumb": "images/thumbs/ember-silk-thumb.webp",
+   "size_kb": 115,
+   "likes": 0,
+   "downloads": 0
+  },
+  {
+   "id": "cotton-candy-haze",
+   "title": "Cotton Candy Haze",
+   "category": "Gradient",
+   "image": "images/cotton-candy-haze.webp",
+   "thumb": "images/thumbs/cotton-candy-haze-thumb.webp",
+   "size_kb": 54,
+   "likes": 0,
+   "downloads": 0
+  },
+  {
+   "id": "northern-glow",
+   "title": "Northern Glow",
+   "category": "Gradient",
+   "image": "images/northern-glow.webp",
+   "thumb": "images/thumbs/northern-glow-thumb.webp",
+   "size_kb": 113,
+   "likes": 0,
+   "downloads": 0
+  },
+  {
+   "id": "sunlit-peach",
+   "title": "Sunlit Peach",
+   "category": "Gradient",
+   "image": "images/sunlit-peach.webp",
+   "thumb": "images/thumbs/sunlit-peach-thumb.webp",
+   "size_kb": 54,
+   "likes": 0,
+   "downloads": 0
+  },
+  {
+   "id": "violet-current",
+   "title": "Violet Current",
+   "category": "Gradient",
+   "image": "images/violet-current.webp",
+   "thumb": "images/thumbs/violet-current-thumb.webp",
+   "size_kb": 75,
+   "likes": 0,
+   "downloads": 0
   }
  ]
 }
