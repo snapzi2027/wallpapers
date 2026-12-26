@@ -162,6 +162,16 @@
    "size_kb": 75,
    "likes": 0,
    "downloads": 0
+  },
+  {
+   "id": "golden-perch",
+   "title": "Golden Perch",
+   "category": "Nature",
+   "image": "images/golden-perch.webp",
+   "thumb": "images/thumbs/golden-perch-thumb.webp",
+   "size_kb": 110,
+   "likes": 0,
+   "downloads": 0
   }
  ]
 }
