@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "base_url": "https://raw.githubusercontent.com/snapzi2027/wallpapers/main/",
  "wallpapers": [
   {
@@ -170,6 +170,56 @@
    "image": "images/golden-perch.webp",
    "thumb": "images/thumbs/golden-perch-thumb.webp",
    "size_kb": 110,
+   "likes": 0,
+   "downloads": 0
+  },
+  {
+   "id": "alpine-mist",
+   "title": "Alpine Mist",
+   "category": "Nature",
+   "image": "images/alpine-mist.webp",
+   "thumb": "images/thumbs/alpine-mist-thumb.webp",
+   "size_kb": 2995,
+   "likes": 0,
+   "downloads": 0
+  },
+  {
+   "id": "maple-retreat",
+   "title": "Maple Retreat",
+   "category": "Nature",
+   "image": "images/maple-retreat.webp",
+   "thumb": "images/thumbs/maple-retreat-thumb.webp",
+   "size_kb": 4664,
+   "likes": 0,
+   "downloads": 0
+  },
+  {
+   "id": "lilac-silk",
+   "title": "Lilac Silk",
+   "category": "Gradient",
+   "image": "images/lilac-silk.webp",
+   "thumb": "images/thumbs/lilac-silk-thumb.webp",
+   "size_kb": 2290,
+   "likes": 0,
+   "downloads": 0
+  },
+  {
+   "id": "rainy-window",
+   "title": "Rainy Window",
+   "category": "Dark",
+   "image": "images/rainy-window.webp",
+   "thumb": "images/thumbs/rainy-window-thumb.webp",
+   "size_kb": 3812,
+   "likes": 0,
+   "downloads": 0
+  },
+  {
+   "id": "milky-dunes",
+   "title": "Milky Dunes",
+   "category": "Dark",
+   "image": "images/milky-dunes.webp",
+   "thumb": "images/thumbs/milky-dunes-thumb.webp",
+   "size_kb": 2787,
    "likes": 0,
    "downloads": 0
   }
