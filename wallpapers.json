@@ -222,6 +222,16 @@
    "size_kb": 762,
    "likes": 0,
    "downloads": 0
+  },
+  {
+   "id": "moonlit-ronin",
+   "title": "Moonlit Ronin",
+   "category": "Dark",
+   "image": "images/moonlit-ronin.webp",
+   "thumb": "images/thumbs/moonlit-ronin-thumb.webp",
+   "size_kb": 666,
+   "likes": 0,
+   "downloads": 0
   }
  ]
 }
