@@ -232,6 +232,16 @@
    "size_kb": 666,
    "likes": 0,
    "downloads": 0
+  },
+  {
+   "id": "sunlit-sprout",
+   "title": "Sunlit Sprout",
+   "category": "Nature",
+   "image": "images/sunlit-sprout.webp",
+   "thumb": "images/thumbs/sunlit-sprout-thumb.webp",
+   "size_kb": 121,
+   "likes": 0,
+   "downloads": 0
   }
  ]
 }
