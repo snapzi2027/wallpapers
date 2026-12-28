@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "base_url": "https://raw.githubusercontent.com/snapzi2027/wallpapers/main/",
  "wallpapers": [
   {
@@ -240,6 +240,46 @@
    "image": "images/sunlit-sprout.webp",
    "thumb": "images/thumbs/sunlit-sprout-thumb.webp",
    "size_kb": 121,
+   "likes": 0,
+   "downloads": 0
+  },
+  {
+   "id": "glass-canyon",
+   "title": "Glass Canyon",
+   "category": "Dark",
+   "image": "images/glass-canyon.webp",
+   "thumb": "images/thumbs/glass-canyon-thumb.webp",
+   "size_kb": 1212,
+   "likes": 0,
+   "downloads": 0
+  },
+  {
+   "id": "sunrise-ridge",
+   "title": "Sunrise Ridge",
+   "category": "Nature",
+   "image": "images/sunrise-ridge.webp",
+   "thumb": "images/thumbs/sunrise-ridge-thumb.webp",
+   "size_kb": 1165,
+   "likes": 0,
+   "downloads": 0
+  },
+  {
+   "id": "forest-lane",
+   "title": "Forest Lane",
+   "category": "Nature",
+   "image": "images/forest-lane.webp",
+   "thumb": "images/thumbs/forest-lane-thumb.webp",
+   "size_kb": 1265,
+   "likes": 0,
+   "downloads": 0
+  },
+  {
+   "id": "basalt-tide",
+   "title": "Basalt Tide",
+   "category": "Nature",
+   "image": "images/basalt-tide.webp",
+   "thumb": "images/thumbs/basalt-tide-thumb.webp",
+   "size_kb": 1354,
    "likes": 0,
    "downloads": 0
   }
