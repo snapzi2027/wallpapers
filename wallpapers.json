@@ -100,7 +100,7 @@
   {
    "id": "sakura-mist",
    "title": "Sakura Mist",
-   "category": "Pastel",
+   "category": "Gradient",
    "image": "images/sakura-mist.webp",
    "thumb": "images/thumbs/sakura-mist-thumb.webp",
    "size_kb": 11,
@@ -121,7 +121,7 @@
   {
    "id": "deep-forest",
    "title": "Deep Forest",
-   "category": "Nature",
+   "category": "Gradient",
    "image": "images/deep-forest.webp",
    "thumb": "images/thumbs/deep-forest-thumb.webp",
    "size_kb": 8,
@@ -671,7 +671,7 @@
   {
    "id": "lilac-silk",
    "title": "Lilac Silk",
-   "category": "Pastel",
+   "category": "Gradient",
    "image": "images/lilac-silk.webp",
    "thumb": "images/thumbs/lilac-silk-thumb.webp",
    "size_kb": 824,
