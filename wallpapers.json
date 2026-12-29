@@ -421,6 +421,133 @@
     "woods",
     "winding road"
    ]
+  },
+  {
+   "id": "dusk-dunes",
+   "title": "Dusk Dunes",
+   "category": "Nature",
+   "image": "images/dusk-dunes.webp",
+   "thumb": "images/thumbs/dusk-dunes-thumb.webp",
+   "size_kb": 187,
+   "likes": 0,
+   "downloads": 0,
+   "keywords": [
+    "desert",
+    "dune",
+    "sand",
+    "sahara",
+    "sunset",
+    "dusk",
+    "minimal",
+    "crescent moon",
+    "moon",
+    "twilight",
+    "purple sky",
+    "landscape",
+    "calm",
+    "warm"
+   ]
+  },
+  {
+   "id": "golden-spruce",
+   "title": "Golden Spruce",
+   "category": "Nature",
+   "image": "images/golden-spruce.webp",
+   "thumb": "images/thumbs/golden-spruce-thumb.webp",
+   "size_kb": 1508,
+   "likes": 0,
+   "downloads": 0,
+   "keywords": [
+    "forest",
+    "spruce",
+    "pine trees",
+    "sunrays",
+    "light beams",
+    "mist",
+    "fog",
+    "mountains",
+    "sunlight",
+    "golden hour",
+    "woods",
+    "nature",
+    "morning"
+   ]
+  },
+  {
+   "id": "lilac-silk",
+   "title": "Lilac Silk",
+   "category": "Pastel",
+   "image": "images/lilac-silk.webp",
+   "thumb": "images/thumbs/lilac-silk-thumb.webp",
+   "size_kb": 824,
+   "likes": 0,
+   "downloads": 0,
+   "keywords": [
+    "pastel",
+    "silk",
+    "fabric",
+    "folds",
+    "lilac",
+    "purple",
+    "peach",
+    "cream",
+    "abstract",
+    "soft",
+    "texture",
+    "elegant",
+    "minimal"
+   ]
+  },
+  {
+   "id": "lantern-alley",
+   "title": "Lantern Alley",
+   "category": "Dark",
+   "image": "images/lantern-alley.webp",
+   "thumb": "images/thumbs/lantern-alley-thumb.webp",
+   "size_kb": 1034,
+   "likes": 0,
+   "downloads": 0,
+   "keywords": [
+    "japan",
+    "tokyo",
+    "street",
+    "lantern",
+    "night",
+    "rain",
+    "alley",
+    "city",
+    "neon",
+    "kyoto",
+    "izakaya",
+    "wet street",
+    "urban",
+    "japanese"
+   ]
+  },
+  {
+   "id": "stellar-shore",
+   "title": "Stellar Shore",
+   "category": "Dark",
+   "image": "images/stellar-shore.webp",
+   "thumb": "images/thumbs/stellar-shore-thumb.webp",
+   "size_kb": 746,
+   "likes": 0,
+   "downloads": 0,
+   "keywords": [
+    "milky way",
+    "stars",
+    "galaxy",
+    "night sky",
+    "coast",
+    "ocean",
+    "beach",
+    "bioluminescence",
+    "glowing waves",
+    "blue",
+    "astrophotography",
+    "cliffs",
+    "night"
+   ]
   }
  ]
 }
