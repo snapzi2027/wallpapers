@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "base_url": "https://raw.githubusercontent.com/snapzi2027/wallpapers/main/",
  "wallpapers": [
   {
@@ -11,7 +11,18 @@
    "thumb": "images/thumbs/night-slate-thumb.webp",
    "size_kb": 8,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "dark",
+    "black",
+    "navy",
+    "gradient",
+    "minimal",
+    "amoled",
+    "plain",
+    "simple",
+    "blur"
+   ]
   },
   {
    "id": "sakura-mist",
@@ -21,7 +32,18 @@
    "thumb": "images/thumbs/sakura-mist-thumb.webp",
    "size_kb": 11,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "pastel",
+    "pink",
+    "lavender",
+    "gradient",
+    "soft",
+    "minimal",
+    "blur",
+    "aesthetic",
+    "light"
+   ]
   },
   {
    "id": "deep-forest",
@@ -31,7 +53,17 @@
    "thumb": "images/thumbs/deep-forest-thumb.webp",
    "size_kb": 8,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "green",
+    "dark green",
+    "forest",
+    "gradient",
+    "minimal",
+    "emerald",
+    "deep",
+    "plain"
+   ]
   },
   {
    "id": "bmw-m4-meadow",
@@ -41,7 +73,19 @@
    "thumb": "images/thumbs/bmw-m4-meadow-thumb.webp",
    "size_kb": 281,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "bmw",
+    "car",
+    "m4",
+    "sports car",
+    "grey",
+    "meadow",
+    "grass",
+    "sky",
+    "automotive",
+    "summer"
+   ]
   },
   {
    "id": "plain-tiger",
@@ -51,7 +95,18 @@
    "thumb": "images/thumbs/plain-tiger-thumb.webp",
    "size_kb": 447,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "butterfly",
+    "plain tiger",
+    "insect",
+    "orange",
+    "wings",
+    "nature",
+    "macro",
+    "bokeh",
+    "wildlife"
+   ]
   },
   {
    "id": "green-marsh-hawk",
@@ -61,7 +116,17 @@
    "thumb": "images/thumbs/green-marsh-hawk-thumb.webp",
    "size_kb": 394,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "dragonfly",
+    "green marsh hawk",
+    "insect",
+    "macro",
+    "nature",
+    "wings",
+    "leaf",
+    "wildlife"
+   ]
   },
   {
    "id": "mustard-in-bloom",
@@ -71,7 +136,18 @@
    "thumb": "images/thumbs/mustard-in-bloom-thumb.webp",
    "size_kb": 368,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "mustard",
+    "flowers",
+    "yellow",
+    "field",
+    "bloom",
+    "nature",
+    "spring",
+    "green",
+    "floral"
+   ]
   },
   {
    "id": "highway-horizon",
@@ -81,7 +157,18 @@
    "thumb": "images/thumbs/highway-horizon-thumb.webp",
    "size_kb": 157,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "road",
+    "highway",
+    "sky",
+    "clouds",
+    "travel",
+    "horizon",
+    "journey",
+    "empty road",
+    "minimal"
+   ]
   },
   {
    "id": "ember-silk",
@@ -91,7 +178,18 @@
    "thumb": "images/thumbs/ember-silk-thumb.webp",
    "size_kb": 115,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "dark",
+    "red",
+    "ember",
+    "silk",
+    "fabric",
+    "abstract",
+    "waves",
+    "amoled",
+    "burgundy"
+   ]
   },
   {
    "id": "golden-perch",
@@ -101,7 +199,18 @@
    "thumb": "images/thumbs/golden-perch-thumb.webp",
    "size_kb": 110,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "birds",
+    "silhouette",
+    "sunset",
+    "orange",
+    "power lines",
+    "wires",
+    "golden hour",
+    "minimal",
+    "sky"
+   ]
   },
   {
    "id": "alpine-mist",
@@ -111,7 +220,18 @@
    "thumb": "images/thumbs/alpine-mist-thumb.webp",
    "size_kb": 771,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "mountains",
+    "mist",
+    "fog",
+    "valley",
+    "sunrise",
+    "alpine",
+    "landscape",
+    "nature",
+    "peaks"
+   ]
   },
   {
    "id": "maple-retreat",
@@ -121,7 +241,18 @@
    "thumb": "images/thumbs/maple-retreat-thumb.webp",
    "size_kb": 1746,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "autumn",
+    "fall",
+    "maple",
+    "red leaves",
+    "lake",
+    "cabin",
+    "reflection",
+    "nature",
+    "foliage"
+   ]
   },
   {
    "id": "rainy-window",
@@ -131,7 +262,18 @@
    "thumb": "images/thumbs/rainy-window-thumb.webp",
    "size_kb": 964,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "rain",
+    "window",
+    "night",
+    "city",
+    "neon",
+    "cozy",
+    "blur",
+    "urban",
+    "moody"
+   ]
   },
   {
    "id": "milky-dunes",
@@ -141,7 +283,18 @@
    "thumb": "images/thumbs/milky-dunes-thumb.webp",
    "size_kb": 762,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "milky way",
+    "stars",
+    "galaxy",
+    "desert",
+    "dunes",
+    "night",
+    "sky",
+    "astrophotography",
+    "purple"
+   ]
   },
   {
    "id": "moonlit-ronin",
@@ -151,7 +304,18 @@
    "thumb": "images/thumbs/moonlit-ronin-thumb.webp",
    "size_kb": 666,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "samurai",
+    "ronin",
+    "warrior",
+    "wolves",
+    "moon",
+    "dark",
+    "japan",
+    "fantasy",
+    "silhouette"
+   ]
   },
   {
    "id": "sunlit-sprout",
@@ -161,7 +325,18 @@
    "thumb": "images/thumbs/sunlit-sprout-thumb.webp",
    "size_kb": 121,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "sprout",
+    "plant",
+    "green",
+    "macro",
+    "leaves",
+    "nature",
+    "growth",
+    "bokeh",
+    "seedling"
+   ]
   },
   {
    "id": "glass-canyon",
@@ -171,7 +346,18 @@
    "thumb": "images/thumbs/glass-canyon-thumb.webp",
    "size_kb": 424,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "city",
+    "skyscraper",
+    "architecture",
+    "buildings",
+    "glass",
+    "urban",
+    "looking up",
+    "blue sky",
+    "modern"
+   ]
   },
   {
    "id": "sunrise-ridge",
@@ -181,7 +367,18 @@
    "thumb": "images/thumbs/sunrise-ridge-thumb.webp",
    "size_kb": 394,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "mountain",
+    "hiker",
+    "sunrise",
+    "ridge",
+    "clouds",
+    "hiking",
+    "adventure",
+    "landscape",
+    "valley"
+   ]
   },
   {
    "id": "forest-lane",
@@ -191,7 +388,18 @@
    "thumb": "images/thumbs/forest-lane-thumb.webp",
    "size_kb": 489,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "ocean",
+    "waves",
+    "sea",
+    "rocks",
+    "aerial",
+    "turquoise",
+    "coast",
+    "water",
+    "nature"
+   ]
   },
   {
    "id": "basalt-tide",
@@ -201,7 +409,18 @@
    "thumb": "images/thumbs/basalt-tide-thumb.webp",
    "size_kb": 522,
    "likes": 0,
-   "downloads": 0
+   "downloads": 0,
+   "keywords": [
+    "forest",
+    "road",
+    "pine",
+    "trees",
+    "mist",
+    "car",
+    "nature",
+    "woods",
+    "winding road"
+   ]
   }
  ]
 }
