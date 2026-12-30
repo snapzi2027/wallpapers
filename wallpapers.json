@@ -1937,6 +1937,98 @@
         "dark",
         "minimal"
       ]
+    },
+    {
+      "id": "road-to-2027",
+      "title": "Road to 2027",
+      "category": "Festive",
+      "image": "images/festive-road-to-2027-stage.webp",
+      "thumb": "images/thumbs/festive-road-to-2027-thumb-stage.webp",
+      "size_kb": 496,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "new year",
+        "2027",
+        "road",
+        "journey",
+        "blue",
+        "light",
+        "silhouette",
+        "future",
+        "hope",
+        "celebration",
+        "festive"
+      ]
+    },
+    {
+      "id": "dear-2027",
+      "title": "Dear 2027",
+      "category": "Festive",
+      "image": "images/festive-dear-2027-stage.webp",
+      "thumb": "images/thumbs/festive-dear-2027-thumb-stage.webp",
+      "size_kb": 139,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "new year",
+        "2027",
+        "dear 2027",
+        "teal",
+        "christmas tree",
+        "sparkles",
+        "green heart",
+        "festive",
+        "dreamy",
+        "light",
+        "celebration"
+      ]
+    },
+    {
+      "id": "retro-2027",
+      "title": "Retro 2027",
+      "category": "Festive",
+      "image": "images/festive-retro-2027-stage.webp",
+      "thumb": "images/thumbs/festive-retro-2027-thumb-stage.webp",
+      "size_kb": 62,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "new year",
+        "2027",
+        "happy new year",
+        "retro",
+        "vintage",
+        "cream",
+        "rainbow",
+        "stripes",
+        "poster",
+        "festive",
+        "celebration"
+      ]
+    },
+    {
+      "id": "golden-countdown",
+      "title": "Golden Countdown",
+      "category": "Festive",
+      "image": "images/festive-golden-countdown-stage.webp",
+      "thumb": "images/thumbs/festive-golden-countdown-thumb-stage.webp",
+      "size_kb": 412,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "new year",
+        "2027",
+        "fireworks",
+        "gold",
+        "black",
+        "night",
+        "celebration",
+        "festive",
+        "golden",
+        "sparks",
+        "countdown"
+      ]
     }
   ]
 }
