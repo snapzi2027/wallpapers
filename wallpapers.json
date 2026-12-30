@@ -4,55 +4,6 @@
   "base_url": "https://raw.githubusercontent.com/snapzi2027/wallpapers/main/",
   "wallpapers": [
     {
-      "id": "aurora-dusk",
-      "title": "Aurora Dusk",
-      "category": "Gradient",
-      "image": "images/aurora-dusk.webp",
-      "thumb": "images/thumbs/aurora-dusk-thumb.webp",
-      "size_kb": 11,
-      "likes": 0,
-      "downloads": 0,
-      "keywords": [
-        "gradient",
-        "abstract",
-        "aurora",
-        "purple",
-        "violet",
-        "blue",
-        "teal",
-        "dusk",
-        "soft",
-        "blur",
-        "smooth",
-        "minimal",
-        "colorful"
-      ]
-    },
-    {
-      "id": "monsoon-teal",
-      "title": "Monsoon Teal",
-      "category": "Gradient",
-      "image": "images/monsoon-teal.webp",
-      "thumb": "images/thumbs/monsoon-teal-thumb.webp",
-      "size_kb": 10,
-      "likes": 0,
-      "downloads": 0,
-      "keywords": [
-        "gradient",
-        "abstract",
-        "teal",
-        "green",
-        "dark",
-        "monsoon",
-        "deep",
-        "soft",
-        "blur",
-        "smooth",
-        "minimal",
-        "calm"
-      ]
-    },
-    {
       "id": "sunset-marigold",
       "title": "Sunset Marigold",
       "category": "Gradient",
@@ -116,26 +67,6 @@
         "blur",
         "aesthetic",
         "light"
-      ]
-    },
-    {
-      "id": "deep-forest",
-      "title": "Deep Forest",
-      "category": "Gradient",
-      "image": "images/deep-forest.webp",
-      "thumb": "images/thumbs/deep-forest-thumb.webp",
-      "size_kb": 8,
-      "likes": 0,
-      "downloads": 0,
-      "keywords": [
-        "green",
-        "dark green",
-        "forest",
-        "gradient",
-        "minimal",
-        "emerald",
-        "deep",
-        "plain"
       ]
     },
     {
@@ -423,30 +354,6 @@
         "reflection",
         "nature",
         "foliage"
-      ]
-    },
-    {
-      "id": "lilac-silk-gradient",
-      "title": "Lilac Silk Gradient",
-      "category": "Gradient",
-      "image": "images/lilac-silk-gradient.webp",
-      "thumb": "images/thumbs/lilac-silk-gradient-thumb.webp",
-      "size_kb": 495,
-      "likes": 0,
-      "downloads": 0,
-      "keywords": [
-        "gradient",
-        "abstract",
-        "lilac",
-        "silver",
-        "purple",
-        "navy",
-        "silk",
-        "waves",
-        "soft",
-        "blur",
-        "smooth",
-        "minimal"
       ]
     },
     {
