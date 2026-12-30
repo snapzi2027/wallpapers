@@ -1889,6 +1889,54 @@
         "vintage",
         "bikes"
       ]
+    },
+    {
+      "id": "crimson-darter",
+      "title": "Crimson Darter",
+      "category": "Nature",
+      "image": "images/crimson-darter.webp",
+      "thumb": "images/thumbs/crimson-darter-thumb.webp",
+      "size_kb": 345,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "dragonfly",
+        "crimson darter",
+        "insect",
+        "orange",
+        "red",
+        "wings",
+        "wildflower",
+        "flower",
+        "macro",
+        "bokeh",
+        "green",
+        "nature"
+      ]
+    },
+    {
+      "id": "slate-beam",
+      "title": "Slate Beam",
+      "category": "Gradient",
+      "image": "images/slate-beam.webp",
+      "thumb": "images/thumbs/slate-beam-thumb.webp",
+      "size_kb": 787,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "gradient",
+        "abstract",
+        "slate blue",
+        "grey",
+        "blue",
+        "light beams",
+        "vertical bands",
+        "film grain",
+        "texture",
+        "soft",
+        "dark",
+        "minimal"
+      ]
     }
   ]
 }
