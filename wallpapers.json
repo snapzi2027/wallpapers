@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "base_url": "https://raw.githubusercontent.com/snapzi2027/wallpapers/main/",
   "wallpapers": [
     {
@@ -2181,6 +2181,75 @@
         "travel",
         "landscape",
         "monochrome"
+      ]
+    },
+    {
+      "id": "paper-tide",
+      "title": "Paper Tide",
+      "category": "Minimal",
+      "image": "images/paper-tide.webp",
+      "thumb": "images/thumbs/paper-tide-thumb.webp",
+      "size_kb": 452,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "paper",
+        "paper cut",
+        "layers",
+        "layered waves",
+        "abstract",
+        "minimal",
+        "teal",
+        "cream",
+        "pale blue",
+        "texture",
+        "wave pattern"
+      ]
+    },
+    {
+      "id": "clay-layers",
+      "title": "Clay Layers",
+      "category": "Minimal",
+      "image": "images/clay-layers.webp",
+      "thumb": "images/thumbs/clay-layers-thumb.webp",
+      "size_kb": 488,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "paper",
+        "paper cut",
+        "layers",
+        "layered waves",
+        "abstract",
+        "minimal",
+        "terracotta",
+        "blush",
+        "cream",
+        "warm tones",
+        "wave pattern"
+      ]
+    },
+    {
+      "id": "dune-layers",
+      "title": "Dune Layers",
+      "category": "Minimal",
+      "image": "images/dune-layers.webp",
+      "thumb": "images/thumbs/dune-layers-thumb.webp",
+      "size_kb": 230,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "paper",
+        "paper cut",
+        "layers",
+        "layered waves",
+        "abstract",
+        "minimal",
+        "slate blue",
+        "beige",
+        "cream",
+        "texture",
+        "wave pattern"
       ]
     }
   ]
