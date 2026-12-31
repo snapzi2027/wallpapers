@@ -2336,6 +2336,50 @@
         "blue",
         "gold"
       ]
+    },
+    {
+      "id": "golden-leaves",
+      "title": "Golden Leaves",
+      "category": "Exclusive",
+      "categories": [
+        "Exclusive",
+        "Nature"
+      ],
+      "image": "images/golden-leaves-20261231-833ab01c8477.webp",
+      "thumb": "images/thumbs/golden-leaves-20261231-833ab01c8477-thumb.webp",
+      "size_kb": 875,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "leaves",
+        "autumn",
+        "sunlight",
+        "golden",
+        "misty hills",
+        "nature"
+      ]
+    },
+    {
+      "id": "amber-rays",
+      "title": "Amber Rays",
+      "category": "Exclusive",
+      "categories": [
+        "Exclusive",
+        "Nature"
+      ],
+      "image": "images/amber-rays-20261231-833ab01c8477.webp",
+      "thumb": "images/thumbs/amber-rays-20261231-833ab01c8477-thumb.webp",
+      "size_kb": 433,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "leaves",
+        "silhouette",
+        "sun",
+        "sun rays",
+        "misty valley",
+        "golden light"
+      ]
     }
   ]
 }
