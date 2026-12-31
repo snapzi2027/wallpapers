@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "base_url": "https://raw.githubusercontent.com/snapzi2027/wallpapers/main/",
   "wallpapers": [
     {
@@ -221,8 +221,11 @@
     {
       "id": "plain-tiger",
       "title": "Plain Tiger",
-      "category": "Nature",      "categories": ["Nature", "Exclusive"],
-
+      "category": "Nature",
+      "categories": [
+        "Nature",
+        "Exclusive"
+      ],
       "image": "images/plain-tiger.webp",
       "thumb": "images/thumbs/plain-tiger-thumb.webp",
       "size_kb": 447,
@@ -243,8 +246,11 @@
     {
       "id": "green-marsh-hawk",
       "title": "Green Marsh Hawk",
-      "category": "Nature",      "categories": ["Nature", "Exclusive"],
-
+      "category": "Nature",
+      "categories": [
+        "Nature",
+        "Exclusive"
+      ],
       "image": "images/green-marsh-hawk.webp",
       "thumb": "images/thumbs/green-marsh-hawk-thumb.webp",
       "size_kb": 394,
@@ -264,8 +270,11 @@
     {
       "id": "highway-horizon",
       "title": "Highway Horizon",
-      "category": "Nature",      "categories": ["Nature", "Exclusive"],
-
+      "category": "Nature",
+      "categories": [
+        "Nature",
+        "Exclusive"
+      ],
       "image": "images/highway-horizon.webp",
       "thumb": "images/thumbs/highway-horizon-thumb.webp",
       "size_kb": 157,
@@ -405,8 +414,11 @@
     {
       "id": "golden-perch",
       "title": "Golden Perch",
-      "category": "Nature",      "categories": ["Nature", "Exclusive"],
-
+      "category": "Nature",
+      "categories": [
+        "Nature",
+        "Exclusive"
+      ],
       "image": "images/golden-perch.webp",
       "thumb": "images/thumbs/golden-perch-thumb.webp",
       "size_kb": 110,
@@ -2383,6 +2395,229 @@
         "sun rays",
         "misty valley",
         "golden light"
+      ]
+    },
+    {
+      "id": "iphone-18-pro-max",
+      "title": "iPhone 18 Pro Max Wallpaper",
+      "category": "iPhone",
+      "categories": [
+        "iPhone",
+        "AMOLED"
+      ],
+      "image": "images/iphone-18-pro-max.webp",
+      "thumb": "images/thumbs/iphone-18-pro-max-thumb.webp",
+      "size_kb": 1519,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "iphone 18 pro max",
+        "iphone",
+        "white neon",
+        "black",
+        "folds",
+        "amoled",
+        "wallpaper"
+      ]
+    },
+    {
+      "id": "iphone-18-pro",
+      "title": "iPhone 18 Pro Wallpaper",
+      "category": "iPhone",
+      "categories": [
+        "iPhone",
+        "AMOLED"
+      ],
+      "image": "images/iphone-18-pro.webp",
+      "thumb": "images/thumbs/iphone-18-pro-thumb.webp",
+      "size_kb": 90,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "iphone 18 pro",
+        "iphone",
+        "red neon",
+        "black",
+        "folds",
+        "amoled",
+        "wallpaper"
+      ]
+    },
+    {
+      "id": "iphone-18",
+      "title": "iPhone 18 Wallpaper",
+      "category": "iPhone",
+      "categories": [
+        "iPhone",
+        "AMOLED"
+      ],
+      "image": "images/iphone-18.webp",
+      "thumb": "images/thumbs/iphone-18-thumb.webp",
+      "size_kb": 80,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "iphone 18",
+        "iphone",
+        "deep red",
+        "flowing ribbons",
+        "amoled",
+        "wallpaper"
+      ]
+    },
+    {
+      "id": "iphone-17-pro",
+      "title": "iPhone 17 Pro Wallpaper",
+      "category": "iPhone",
+      "categories": [
+        "iPhone",
+        "Gradient"
+      ],
+      "image": "images/iphone-17-pro.webp",
+      "thumb": "images/thumbs/iphone-17-pro-thumb.webp",
+      "size_kb": 942,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "iphone 17 pro",
+        "iphone",
+        "mauve",
+        "dusty rose",
+        "folds",
+        "gradient",
+        "wallpaper"
+      ]
+    },
+    {
+      "id": "iphone-17",
+      "title": "iPhone 17 Wallpaper",
+      "category": "iPhone",
+      "categories": [
+        "iPhone",
+        "Minimal"
+      ],
+      "image": "images/iphone-17.webp",
+      "thumb": "images/thumbs/iphone-17-thumb.webp",
+      "size_kb": 602,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "iphone 17",
+        "iphone",
+        "white",
+        "silver",
+        "folds",
+        "minimal",
+        "wallpaper"
+      ]
+    },
+    {
+      "id": "iphone-air",
+      "title": "iPhone Air Wallpaper",
+      "category": "iPhone",
+      "categories": [
+        "iPhone",
+        "Minimal"
+      ],
+      "image": "images/iphone-air.webp",
+      "thumb": "images/thumbs/iphone-air-thumb.webp",
+      "size_kb": 477,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "iphone air",
+        "iphone",
+        "blue",
+        "lavender",
+        "folds",
+        "minimal",
+        "wallpaper"
+      ]
+    },
+    {
+      "id": "crimson-orbs",
+      "title": "Crimson Orbs",
+      "category": "AMOLED",
+      "image": "images/crimson-orbs.webp",
+      "thumb": "images/thumbs/crimson-orbs-thumb.webp",
+      "size_kb": 127,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "crimson",
+        "red",
+        "orbs",
+        "glossy",
+        "black",
+        "amoled"
+      ]
+    },
+    {
+      "id": "magenta-halo",
+      "title": "Magenta Halo",
+      "category": "AMOLED",
+      "image": "images/magenta-halo.webp",
+      "thumb": "images/thumbs/magenta-halo-thumb.webp",
+      "size_kb": 102,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "magenta",
+        "glowing rings",
+        "concentric",
+        "black",
+        "amoled"
+      ]
+    },
+    {
+      "id": "emerald-peak",
+      "title": "Emerald Peak",
+      "category": "Nature",
+      "image": "images/emerald-peak.webp",
+      "thumb": "images/thumbs/emerald-peak-thumb.webp",
+      "size_kb": 91,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "mountain",
+        "peak",
+        "green",
+        "nature",
+        "black sky"
+      ]
+    },
+    {
+      "id": "scarlet-mist",
+      "title": "Scarlet Mist",
+      "category": "Nature",
+      "image": "images/scarlet-mist.webp",
+      "thumb": "images/thumbs/scarlet-mist-thumb.webp",
+      "size_kb": 208,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "teal",
+        "mist",
+        "pine forest",
+        "red glow",
+        "nature"
+      ]
+    },
+    {
+      "id": "rose-reverie",
+      "title": "Rose Reverie",
+      "category": "Anime",
+      "image": "images/rose-reverie.webp",
+      "thumb": "images/thumbs/rose-reverie-thumb.webp",
+      "size_kb": 433,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "anime",
+        "girl",
+        "pink cardigan",
+        "illustration",
+        "pink"
       ]
     }
   ]
