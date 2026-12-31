@@ -2619,6 +2619,431 @@
         "illustration",
         "pink"
       ]
+    },
+    {
+      "id": "space-violet-spiral",
+      "title": "Violet Spiral",
+      "category": "Space",
+      "image": "images/space-violet-spiral.webp",
+      "thumb": "images/thumbs/space-violet-spiral-thumb.webp",
+      "size_kb": 1288,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "space",
+        "galaxy",
+        "spiral",
+        "purple",
+        "violet",
+        "stars",
+        "nebula",
+        "cosmic",
+        "dark"
+      ]
+    },
+    {
+      "id": "space-nebula-bloom",
+      "title": "Nebula Bloom",
+      "category": "Space",
+      "image": "images/space-nebula-bloom.webp",
+      "thumb": "images/thumbs/space-nebula-bloom-thumb.webp",
+      "size_kb": 1032,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "space",
+        "nebula",
+        "purple",
+        "stars",
+        "cosmic",
+        "glow",
+        "universe",
+        "dark"
+      ]
+    },
+    {
+      "id": "space-ember-vortex",
+      "title": "Ember Vortex",
+      "category": "Space",
+      "image": "images/space-ember-vortex.webp",
+      "thumb": "images/thumbs/space-ember-vortex-thumb.webp",
+      "size_kb": 600,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "space",
+        "vortex",
+        "orange",
+        "black",
+        "spiral",
+        "abstract",
+        "cosmic",
+        "dark",
+        "amoled"
+      ]
+    },
+    {
+      "id": "minimal-soft-dune",
+      "title": "Soft Dune",
+      "category": "Minimal",
+      "image": "images/minimal-soft-dune.webp",
+      "thumb": "images/thumbs/minimal-soft-dune-thumb.webp",
+      "size_kb": 257,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "minimal",
+        "beige",
+        "cream",
+        "curves",
+        "abstract",
+        "soft",
+        "3d",
+        "neutral"
+      ]
+    },
+    {
+      "id": "minimal-clay-forms",
+      "title": "Clay Forms",
+      "category": "Minimal",
+      "image": "images/minimal-clay-forms.webp",
+      "thumb": "images/thumbs/minimal-clay-forms-thumb.webp",
+      "size_kb": 622,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "minimal",
+        "terracotta",
+        "shapes",
+        "geometric",
+        "clay",
+        "beige",
+        "still life",
+        "warm"
+      ]
+    },
+    {
+      "id": "minimal-dune-line",
+      "title": "Dune Line",
+      "category": "Minimal",
+      "image": "images/minimal-dune-line.webp",
+      "thumb": "images/thumbs/minimal-dune-line-thumb.webp",
+      "size_kb": 325,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "minimal",
+        "dune",
+        "sand",
+        "black",
+        "white",
+        "landscape",
+        "contrast",
+        "calm"
+      ]
+    },
+    {
+      "id": "bikes-night-run",
+      "title": "Night Run",
+      "category": "Bikes",
+      "image": "images/bikes-night-run.webp",
+      "thumb": "images/thumbs/bikes-night-run-thumb.webp",
+      "size_kb": 1616,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "motorcycle",
+        "bike",
+        "night",
+        "motion",
+        "blur",
+        "city",
+        "lights",
+        "speed",
+        "dark"
+      ]
+    },
+    {
+      "id": "bikes-twilight-rider",
+      "title": "Twilight Rider",
+      "category": "Bikes",
+      "image": "images/bikes-twilight-rider.webp",
+      "thumb": "images/thumbs/bikes-twilight-rider-thumb.webp",
+      "size_kb": 209,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "motorcycle",
+        "bike",
+        "silhouette",
+        "sunset",
+        "dusk",
+        "moon",
+        "stars",
+        "ride"
+      ]
+    },
+    {
+      "id": "bikes-firelight",
+      "title": "Firelight",
+      "category": "Bikes",
+      "image": "images/bikes-firelight.webp",
+      "thumb": "images/thumbs/bikes-firelight-thumb.webp",
+      "size_kb": 9947,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "motorcycle",
+        "bike",
+        "fire",
+        "night",
+        "silhouette",
+        "warm",
+        "desert",
+        "adventure"
+      ]
+    },
+    {
+      "id": "festive-diya-glow",
+      "title": "Diya Glow",
+      "category": "Festive",
+      "image": "images/festive-diya-glow.webp",
+      "thumb": "images/thumbs/festive-diya-glow-thumb.webp",
+      "size_kb": 688,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "festive",
+        "diwali",
+        "diya",
+        "candle",
+        "rangoli",
+        "lights",
+        "dark",
+        "gold",
+        "indian"
+      ]
+    },
+    {
+      "id": "festive-lamp-in-blue",
+      "title": "Lamp in Blue",
+      "category": "Festive",
+      "image": "images/festive-lamp-in-blue.webp",
+      "thumb": "images/thumbs/festive-lamp-in-blue-thumb.webp",
+      "size_kb": 1374,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "festive",
+        "diwali",
+        "diya",
+        "lamp",
+        "bokeh",
+        "blue",
+        "purple",
+        "night",
+        "glow"
+      ]
+    },
+    {
+      "id": "festive-sacred-light",
+      "title": "Sacred Light",
+      "category": "Festive",
+      "image": "images/festive-sacred-light.webp",
+      "thumb": "images/thumbs/festive-sacred-light-thumb.webp",
+      "size_kb": 1659,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "festive",
+        "diwali",
+        "diya",
+        "lamps",
+        "rangoli",
+        "warm",
+        "tradition",
+        "indian"
+      ]
+    },
+    {
+      "id": "cars-after-hours",
+      "title": "After Hours",
+      "category": "Cars",
+      "image": "images/cars-after-hours.webp",
+      "thumb": "images/thumbs/cars-after-hours-thumb.webp",
+      "size_kb": 367,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "car",
+        "garage",
+        "dark",
+        "silhouette",
+        "night",
+        "automotive",
+        "moody",
+        "black"
+      ]
+    },
+    {
+      "id": "cars-aerial-line",
+      "title": "Aerial Line",
+      "category": "Cars",
+      "image": "images/cars-aerial-line.webp",
+      "thumb": "images/thumbs/cars-aerial-line-thumb.webp",
+      "size_kb": 2900,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "car",
+        "sports car",
+        "road",
+        "black",
+        "drive",
+        "automotive",
+        "speed",
+        "highway"
+      ]
+    },
+    {
+      "id": "cars-alpine-drive",
+      "title": "Alpine Drive",
+      "category": "Cars",
+      "image": "images/cars-alpine-drive.webp",
+      "thumb": "images/thumbs/cars-alpine-drive-thumb.webp",
+      "size_kb": 1763,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "car",
+        "sedan",
+        "mountains",
+        "sunset",
+        "road",
+        "luxury",
+        "automotive",
+        "drive"
+      ]
+    },
+    {
+      "id": "amoled-onyx-ripple",
+      "title": "Onyx Ripple",
+      "category": "AMOLED",
+      "image": "images/amoled-onyx-ripple.webp",
+      "thumb": "images/thumbs/amoled-onyx-ripple-thumb.webp",
+      "size_kb": 68,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "amoled",
+        "black",
+        "dark",
+        "waves",
+        "texture",
+        "minimal",
+        "abstract",
+        "onyx"
+      ]
+    },
+    {
+      "id": "amoled-black-silk",
+      "title": "Black Silk",
+      "category": "AMOLED",
+      "image": "images/amoled-black-silk.webp",
+      "thumb": "images/thumbs/amoled-black-silk-thumb.webp",
+      "size_kb": 77,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "amoled",
+        "black",
+        "silk",
+        "fabric",
+        "dark",
+        "texture",
+        "abstract",
+        "elegant"
+      ]
+    },
+    {
+      "id": "amoled-ember-marble",
+      "title": "Ember Marble",
+      "category": "AMOLED",
+      "image": "images/amoled-ember-marble.webp",
+      "thumb": "images/thumbs/amoled-ember-marble-thumb.webp",
+      "size_kb": 1604,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "amoled",
+        "black",
+        "red",
+        "marble",
+        "abstract",
+        "dark",
+        "texture",
+        "bold"
+      ]
+    },
+    {
+      "id": "gradient-solar-haze",
+      "title": "Solar Haze",
+      "category": "Gradient",
+      "image": "images/gradient-solar-haze.webp",
+      "thumb": "images/thumbs/gradient-solar-haze-thumb.webp",
+      "size_kb": 930,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "gradient",
+        "orange",
+        "sun",
+        "warm",
+        "glow",
+        "minimal",
+        "abstract",
+        "haze"
+      ]
+    },
+    {
+      "id": "gradient-deep-teal",
+      "title": "Deep Teal",
+      "category": "Gradient",
+      "image": "images/gradient-deep-teal.webp",
+      "thumb": "images/thumbs/gradient-deep-teal-thumb.webp",
+      "size_kb": 339,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "gradient",
+        "teal",
+        "blue",
+        "ocean",
+        "smooth",
+        "minimal",
+        "abstract",
+        "calm"
+      ]
+    },
+    {
+      "id": "gradient-lilac-drift",
+      "title": "Lilac Drift",
+      "category": "Gradient",
+      "image": "images/gradient-lilac-drift.webp",
+      "thumb": "images/thumbs/gradient-lilac-drift-thumb.webp",
+      "size_kb": 895,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "gradient",
+        "lilac",
+        "purple",
+        "blue",
+        "pastel",
+        "soft",
+        "abstract",
+        "dreamy"
+      ]
     }
   ]
 }
