@@ -3246,6 +3246,46 @@
         "monk",
         "mountains"
       ]
+    },
+    {
+      "id": "cloud-dream",
+      "title": "Cloud Dream",
+      "category": "Minimal",
+      "image": "images/cloud-dream.webp",
+      "thumb": "images/thumbs/cloud-dream-thumb.webp",
+      "size_kb": 212,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "minimal",
+        "sky",
+        "clouds",
+        "grass",
+        "portrait",
+        "soft",
+        "blue",
+        "dreamy"
+      ]
+    },
+    {
+      "id": "again",
+      "title": "Again",
+      "category": "Dark",
+      "image": "images/again.webp",
+      "thumb": "images/thumbs/again-thumb.webp",
+      "size_kb": 164,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "dark",
+        "city",
+        "skyscrapers",
+        "fog",
+        "night",
+        "blue",
+        "quote",
+        "moody"
+      ]
     }
   ]
 }
