@@ -3286,6 +3286,258 @@
         "quote",
         "moody"
       ]
+    },
+    {
+      "id": "nature-midnight-ridge",
+      "title": "Midnight Ridge",
+      "category": "Nature",
+      "image": "images/nature-midnight-ridge.webp",
+      "thumb": "images/thumbs/nature-midnight-ridge-thumb.webp",
+      "size_kb": 240,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "nature",
+        "mountains",
+        "night",
+        "blue",
+        "ridge",
+        "dark"
+      ]
+    },
+    {
+      "id": "amoled-azure-fold",
+      "title": "Azure Fold",
+      "category": "AMOLED",
+      "image": "images/amoled-azure-fold.webp",
+      "thumb": "images/thumbs/amoled-azure-fold-thumb.webp",
+      "size_kb": 218,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "amoled",
+        "abstract",
+        "blue",
+        "black",
+        "dark",
+        "minimal"
+      ]
+    },
+    {
+      "id": "amoled-cobalt-bloom",
+      "title": "Cobalt Bloom",
+      "category": "AMOLED",
+      "image": "images/amoled-cobalt-bloom.webp",
+      "thumb": "images/thumbs/amoled-cobalt-bloom-thumb.webp",
+      "size_kb": 137,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "amoled",
+        "abstract",
+        "blue",
+        "3d",
+        "dark",
+        "smooth"
+      ]
+    },
+    {
+      "id": "nature-tide-break",
+      "title": "Tide Break",
+      "category": "Nature",
+      "image": "images/nature-tide-break.webp",
+      "thumb": "images/thumbs/nature-tide-break-thumb.webp",
+      "size_kb": 2992,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "nature",
+        "ocean",
+        "wave",
+        "sea",
+        "turquoise",
+        "aerial"
+      ]
+    },
+    {
+      "id": "nature-lagoon-line",
+      "title": "Lagoon Line",
+      "category": "Nature",
+      "image": "images/nature-lagoon-line.webp",
+      "thumb": "images/thumbs/nature-lagoon-line-thumb.webp",
+      "size_kb": 3603,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "nature",
+        "coast",
+        "aerial",
+        "turquoise",
+        "forest",
+        "water"
+      ]
+    },
+    {
+      "id": "space-orion-haze",
+      "title": "Orion Haze",
+      "category": "Space",
+      "image": "images/space-orion-haze.webp",
+      "thumb": "images/thumbs/space-orion-haze-thumb.webp",
+      "size_kb": 9052,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "space",
+        "nebula",
+        "stars",
+        "orion",
+        "purple",
+        "night"
+      ]
+    },
+    {
+      "id": "space-orbital-dawn",
+      "title": "Orbital Dawn",
+      "category": "Space",
+      "image": "images/space-orbital-dawn.webp",
+      "thumb": "images/thumbs/space-orbital-dawn-thumb.webp",
+      "size_kb": 6168,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "space",
+        "earth",
+        "orbit",
+        "planet",
+        "clouds",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "cars-jade-garage",
+      "title": "Jade Garage",
+      "category": "Cars",
+      "image": "images/cars-jade-garage.webp",
+      "thumb": "images/thumbs/cars-jade-garage-thumb.webp",
+      "size_kb": 177,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "cars",
+        "porsche",
+        "garage",
+        "green",
+        "dark",
+        "supercar"
+      ]
+    },
+    {
+      "id": "cars-apex-run",
+      "title": "Apex Run",
+      "category": "Cars",
+      "image": "images/cars-apex-run.webp",
+      "thumb": "images/thumbs/cars-apex-run-thumb.webp",
+      "size_kb": 1098,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "cars",
+        "supercar",
+        "track",
+        "race",
+        "black",
+        "speed"
+      ]
+    },
+    {
+      "id": "cars-verde-stance",
+      "title": "Verde Stance",
+      "category": "Cars",
+      "image": "images/cars-verde-stance.webp",
+      "thumb": "images/thumbs/cars-verde-stance-thumb.webp",
+      "size_kb": 4866,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "cars",
+        "mustang",
+        "green",
+        "road",
+        "sport",
+        "auto"
+      ]
+    },
+    {
+      "id": "bikes-amber-ride",
+      "title": "Amber Ride",
+      "category": "Bikes",
+      "image": "images/bikes-amber-ride.webp",
+      "thumb": "images/thumbs/bikes-amber-ride-thumb.webp",
+      "size_kb": 1696,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "bikes",
+        "motorcycle",
+        "orange",
+        "sport",
+        "street",
+        "ride"
+      ]
+    },
+    {
+      "id": "bikes-crimson-torque",
+      "title": "Crimson Torque",
+      "category": "Bikes",
+      "image": "images/bikes-crimson-torque.webp",
+      "thumb": "images/thumbs/bikes-crimson-torque-thumb.webp",
+      "size_kb": 3422,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "bikes",
+        "ducati",
+        "red",
+        "garage",
+        "motorcycle",
+        "power"
+      ]
+    },
+    {
+      "id": "gradient-iris-fade",
+      "title": "Iris Fade",
+      "category": "Gradient",
+      "image": "images/gradient-iris-fade.webp",
+      "thumb": "images/thumbs/gradient-iris-fade-thumb.webp",
+      "size_kb": 895,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "gradient",
+        "abstract",
+        "purple",
+        "blue",
+        "soft",
+        "minimal"
+      ]
+    },
+    {
+      "id": "minimal-rose-noir",
+      "title": "Rose Noir",
+      "category": "Minimal",
+      "image": "images/minimal-rose-noir.webp",
+      "thumb": "images/thumbs/minimal-rose-noir-thumb.webp",
+      "size_kb": 220,
+      "likes": 0,
+      "downloads": 0,
+      "keywords": [
+        "minimal",
+        "flowers",
+        "roses",
+        "pink",
+        "black",
+        "dark"
+      ]
     }
   ]
 }
